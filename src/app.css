@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sage-50: #f2f7f1;
+  --color-sage-100: #e1ede0;
+  --color-sage-200: #c6dbc3;
+  --color-sage-300: #9fbfa0;
+  --color-sage-400: #90AB8B;
+  --color-sage-500: #73966e;
+  --color-sage-600: #90AB8B;
+  --color-sage-700: #4a6347;
+  --color-sage-800: #3d503b;
+  --color-sage-900: #334232;
+  --color-sage-950: #1B211A;
+
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #f1f5f9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-300: #cbd5e1;
+  --color-slate-400: #94a3b8;
+  --color-slate-500: #64748b;
+  --color-slate-600: #475569;
+  --color-slate-700: #3B4953;
+  --color-slate-800: #242b23;
+  --color-slate-900: #1B211A;
+  --color-slate-950: #0f120f;
+
+  --color-cream-base: #F6F0D7;
+  --color-forest-deep: #1B211A;
+
+  --font-sans: "Inter", sans-serif;
+  --radius-brand: 40px;
+}
+
+:root {
+  --sage-primary: #90AB8B;
+  --slate-header: #3B4953;
+  --cream-base: #F6F0D7;
+  --forest-deep: #1B211A;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  @apply bg-cream-base text-slate-950 font-sans;
+  background-color: var(--cream-base);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply text-slate-700 font-semibold;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-cream-base border-l border-slate-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 transition-colors;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-sage-400;
+}
+
+/* Firefox support */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #F6F0D7;
+}
+
+/* Fix for potential gaps during navigation */
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
